@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Modeler Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Apply Inter font and smooth scrolling */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a; /* Use a dark slate background */
+            color: #e2e8f0; /* Light text color */
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Simple scrollbar for a modern look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1e293b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #38bdf8; /* Use a bright accent color */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #7dd3fc;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-700">
+        <nav class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Brand -->
+                <a href="#home" class="text-2xl font-bold text-white transition-colors hover:text-cyan-400">
+                    Your Name
+                </a>
+                
+                <!-- Navigation Links -->
+                <div class="hidden sm:flex sm:space-x-6">
+                    <a href="#home" class="px-3 py-2 rounded-md text-sm font-medium text-slate-300 hover:bg-slate-700 hover:text-white transition-all">Home</a>
+                    <a href="#about" class="px-3 py-2 rounded-md text-sm font-medium text-slate-300 hover:bg-slate-700 hover:text-white transition-all">About</a>
+                    <a href="#projects" class="px-3 py-2 rounded-md text-sm font-medium text-slate-300 hover:bg-slate-700 hover:text-white transition-all">Projects</a>
+                    <a href="#contact" class="px-3 py-2 rounded-md text-sm font-medium text-slate-300 hover:bg-slate-700 hover:text-white transition-all">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative flex items-center justify-center h-screen min-h-[600px] pt-16">
+            <!-- Background Gradient -->
+            <div class="absolute inset-0 -z-10 overflow-hidden">
+                <div class="absolute top-0 left-1/4 w-96 h-96 bg-cyan-600/30 rounded-full filter blur-3xl opacity-50 animate-pulse"></div>
+                <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-indigo-600/30 rounded-full filter blur-3xl opacity-50 animate-pulse animation-delay-4000"></div>
+            </div>
+            
+            <div class="text-center px-4">
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white leading-tight">
+                    Digital Sculptor
+                    <span class="block text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-indigo-500">
+                        & 3D Artist
+                    </span>
+                </h1>
+                <p class="mt-6 text-lg sm:text-xl max-w-2xl mx-auto text-slate-300">
+                    Bringing imagination to life through hard-surface modeling, organic sculpting, and photorealistic texturing.
+                </p>
+                <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#projects" class="w-full sm:w-auto px-8 py-3 rounded-lg text-base font-medium text-white bg-cyan-600 hover:bg-cyan-500 transition-all transform hover:scale-105 shadow-lg">
+                        View My Work
+                    </a>
+                    <a href="#about" class="w-full sm:w-auto px-8 py-3 rounded-lg text-base font-medium text-slate-200 bg-slate-700/50 hover:bg-slate-700 transition-all shadow-lg">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-24 sm:py-32 bg-slate-900">
+            <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                    <!-- About Text -->
+                    <div>
+                        <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">About Me</h2>
+                        <p class="mt-6 text-lg text-slate-300 leading-relaxed">
+                            Hello! I'm a passionate 3D artist with a deep love for creating immersive worlds and compelling characters. From a young age, I was fascinated by the magic of video games and animated films, which sparked my journey into the world of digital art.
+                        </p>
+                        <p class="mt-4 text-lg text-slate-300 leading-relaxed">
+                            My expertise lies in transforming 2D concepts into fully-realized 3D models. I thrive on the technical challenges of hard-surface modeling, finding joy in every perfectly placed edge loop. I also have a strong foundation in organic sculpting, breathing life into creatures and characters with dynamic forms and intricate details.
+                        </p>
+                        <p class="mt-4 text-lg text-slate-300 leading-relaxed">
+                            I am driven by a constant desire to learn and push the boundaries of my craft. My goal is to collaborate with creative teams to build unforgettable experiences.
+                        </p>
+                    </div>
+                    
+                    <!-- Skills & Software -->
+                    <div class="bg-slate-800 p-8 rounded-xl shadow-2xl">
+                        <h3 class="text-2xl font-bold text-white mb-6">Core Competencies</h3>
+                        
+                        <!-- Software List -->
+                        <div class="mb-6">
+                            <h4 class="text-lg font-semibold text-cyan-400 mb-3">Software Proficiency</h4>
+                            <ul class="flex flex-wrap gap-3">
+                                <li class="bg-slate-700 text-slate-200 text-sm font-medium px-4 py-1.5 rounded-full">Blender</li>
+                                <li class="bg-slate-700 text-slate-200 text-sm font-medium px-4 py-1.5 rounded-full">Unreal Engine</li>
+                                <li class="bg-slate-700 text-slate-200 text-sm font-medium px-4 py-1.5 rounded-full">Unity</li>
+                                <li class="bg-slate-700 text-slate-200 text-sm font-medium px-4 py-1.5 rounded-full">Roblox Studio</li>
+                                <li class="bg-slate-700 text-slate-200 text-sm font-medium px-4 py-1.5 rounded-full">Photoshop</li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Skills List -->
+                        <div>
+                            <h4 class="text-lg font-semibold text-cyan-400 mb-3">Skills</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-center">
+                                    <svg class="h-5 w-5 text-cyan-500 mr-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" /></svg>
+                                    <span class="text-slate-300">Hard-Surface & Organic Modeling</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="h-5 w-5 text-cyan-500 mr-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" /></svg>
+                                    <span class="text-slate-300">PBR Texturing & Shading</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="h-5 w-5 text-cyan-500 mr-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" /></svg>
+                                    <span class="text-slate-300">Retopology & UV Unwrapping</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <svg class="h-5 w-5 text-cyan-500 mr-3" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" /></svg>
+                                    <span class="text-slate-300">Lighting & Photorealistic Rendering</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Gallery Section -->
+        <section id="projects" class="py-24 sm:py-32">
+            <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">My Projects</h2>
+                    <p class="mt-4 text-lg text-slate-300 max-w-2xl mx-auto">
+                        A selection of my work, from game assets and character models to product visualizations.
+                    </p>
+                </div>
+                
+                <!-- Project Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Project Card 1 -->
+                    <div class="group bg-slate-800 rounded-xl overflow-hidden shadow-2xl transition-all duration-300 transform hover:-translate-y-2 hover:shadow-cyan-500/20">
+                        <img class="w-full h-60 object-cover" 
+                             src="https://placehold.co/600x400/94a3b8/1e293b?text=Sci-Fi+Vehicle" 
+                             alt="Placeholder image of a sci-fi vehicle"
+                             onerror="this.src='https://placehold.co/600x400/94a3b8/1e293b?text=Image+Not+Found'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white mb-2">Project: "Ares" Speeder</h3>
+                            <p class="text-slate-300 mb-4 text-sm">
+                                A game-ready, hard-surface model of a futuristic hovercraft. Modeled in Blender, textured in Substance Painter.
+                            </p>
+                            <a href="https://www.artstation.com/artwork/lRe0Jz" target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-lg text-sm font-medium text-white bg-cyan-600 hover:bg-cyan-500 transition-all shadow-md group-hover:shadow-lg">
+                                View on ArtStation
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project Card 2 -->
+                    <div class="group bg-slate-800 rounded-xl overflow-hidden shadow-2xl transition-all duration-300 transform hover:-translate-y-2 hover:shadow-cyan-500/20">
+                        <img class="w-full h-60 object-cover" 
+                             src="https://placehold.co/600x400/a78bfa/1e293b?text=Creature+Sculpt" 
+                             alt="Placeholder image of a creature sculpt"
+                             onerror="this.src='https://placehold.co/600x400/a78bfa/1e293b?text=Image+Not+Found'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white mb-2">"Gloomfang" Creature</h3>
+                            <p class="text-slate-300 mb-4 text-sm">
+                                High-poly organic sculpt of a fantasy predator, created in ZBrush. Focused on dynamic posing and anatomical detail.
+                            </p>
+                            <a href="https://www.artstation.com/artwork/wJ5Jg9" target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-lg text-sm font-medium text-white bg-cyan-600 hover:bg-cyan-500 transition-all shadow-md group-hover:shadow-lg">
+                                See Details
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project Card 3 -->
+                    <div class="group bg-slate-800 rounded-xl overflow-hidden shadow-2xl transition-all duration-300 transform hover:-translate-y-2 hover:shadow-cyan-500/20">
+                        <img class="w-full h-60 object-cover" 
+                             src="https://placehold.co/600x400/f87171/1e293b?text=Architectural+Viz" 
+                             alt="Placeholder image of an architectural visualization"
+                             onerror="this.src='https://placehold.co/600x400/f87171/1e293b?text=Image+Not+Found'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white mb-2">Modern Loft Interior</h3>
+                            <p class="text-slate-300 mb-4 text-sm">
+                                A photorealistic architectural visualization render of a modern apartment, focusing on lighting and material fidelity.
+                            </p>
+                            <a href="https://www.artstation.com/artwork/B1m666" target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-lg text-sm font-medium text-white bg-cyan-600 hover:bg-cyan-500 transition-all shadow-md group-hover:shadow-lg">
+                                View Renders
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project Card 4 -->
+                    <div class="group bg-slate-800 rounded-xl overflow-hidden shadow-2xl transition-all duration-300 transform hover:-translate-y-2 hover:shadow-cyan-500/20">
+                        <img class="w-full h-60 object-cover" 
+                             src="https://placehold.co/600x400/fbbf24/1e293b?text=Game-Ready+Prop" 
+                             alt="Placeholder image of a game-ready prop"
+                             onerror="this.src='https://placehold.co/600x400/fbbf24/1e293b?text=Image+Not+Found'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white mb-2">Stylized Treasure Chest</h3>
+                            <p class="text-slate-300 mb-4 text-sm">
+                                A low-poly, hand-painted prop designed for a stylized fantasy game. Optimized for performance in Unreal Engine.
+                            </p>
+                            <a href="https://sketchfab.com/3d-models/stylized-treasure-chest-handpaint-66bdfb0416a241e59367d15fb3c200ab" target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-lg text-sm font-medium text-white bg-cyan-600 hover:bg-cyan-500 transition-all shadow-md group-hover:shadow-lg">
+                                See on Sketchfab
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project Card 5 -->
+                    <div class="group bg-slate-800 rounded-xl overflow-hidden shadow-2xl transition-all duration-300 transform hover:-translate-y-2 hover:shadow-cyan-500/20">
+                        <img class="w-full h-60 object-cover" 
+                             src="https://placehold.co/600x400/34d399/1e293b?text=Product+Render" 
+                             alt="Placeholder image of a product render"
+                             onerror="this.src='https://placehold.co/600x400/34d399/1e293b?text=Image+Not+Found'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white mb-2">'Chrono' Watch Render</h3>
+                            <p class="text-slate-300 mb-4 text-sm">
+                                High-fidelity product visualization of a luxury watch, created for marketing and advertising materials.
+                            </p>
+                            <a href="https://www.artstation.com/artwork/xY6rJ2" target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-lg text-sm font-medium text-white bg-cyan-600 hover:bg-cyan-500 transition-all shadow-md group-hover:shadow-lg">
+                                View Gallery
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Project Card 6 -->
+                    <div class="group bg-slate-800 rounded-xl overflow-hidden shadow-2xl transition-all duration-300 transform hover:-translate-y-2 hover:shadow-cyan-500/20">
+                        <img class="w-full h-60 object-cover" 
+                             src="https://placehold.co/600x400/60a5fa/1e293b?text=Stylized+Character" 
+                             alt="Placeholder image of a stylized character"
+                             onerror="this.src='https://placehold.co/600x400/60a5fa/1e293b?text=Image+Not+Found'">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-white mb-2">"Kira" the Adventurer</h3>
+                            <p class="text-slate-300 mb-4 text-sm">
+                                A complete real-time character model, from high-poly sculpt to low-poly, retopologized, and rigged game asset.
+                            </p>
+                            <a href="https://www.artstation.com/artwork/qQ0eoz" target="_blank" rel="noopener noreferrer" class="inline-block px-5 py-2.5 rounded-lg text-sm font-medium text-white bg-cyan-600 hover:bg-cyan-500 transition-all shadow-md group-hover:shadow-lg">
+                                See Turntable
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 sm:py-32 bg-slate-900">
+            <div class="container mx-auto max-w-3xl text-center px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
+                    Let's Create Something Together
+                </h2>
+                <p class="mt-4 text-lg text-slate-300 leading-relaxed">
+                    I'm currently available for freelance projects and full-time opportunities. If you have an idea you'd like to discuss, or just want to say hi, feel free to reach out!
+                </p>
+                <a href="mailto:your-email@example.com" class="mt-10 inline-block px-10 py-4 rounded-lg text-lg font-medium text-white bg-gradient-to-r from-cyan-500 to-indigo-600 hover:from-cyan-400 hover:to-indigo-500 transition-all transform hover:scale-105 shadow-lg">
+                    Get In Touch
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-700">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col sm:flex-row justify-between items-center">
+                <p class="text-sm text-slate-400">&copy; 2025 Your Name. All rights reserved.</p>
+                
+                <!-- Social Media Icons -->
+                <div class="flex space-x-6 mt-4 sm:mt-0">
+                    <a href="https://www.artstation.com/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-cyan-400 transition-colors" aria-label="ArtStation">
+                        <svg class_="" fill="currentColor" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.6 10.64a.5.5 0 0 0-.46.33L10.3 22h-3.6l3.8-10.2a.5.5 0 0 0-.46-.67H3.4L2 12.87l6.65.02 1.9-5.1-.03.06-1.9 5.1-6.65-.02L1 11.13 2 9h9.1a.5.5 0 0 0 .46-.33l1.83-5.34H17l-1.9 5.34a.5.5 0 0 0 .46.67h6.63l1.4-1.74-6.65-.02-1.89 5.1.04-.07 1.89-5.1 6.65.02 1.1 1.74-1.1.01h-7.7Z"/></svg>
+                    </a>
+                    <a href="httpss://www.linkedin.com/in/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-cyan-400 transition-colors" aria-label="LinkedIn">
+                        <svg fill="currentColor" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                    <a href="https://www.x.com/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-cyan-400 transition-colors" aria-label="Twitter">
+                        <svg fill="currentColor" width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-.422.724-.665 1.565-.665 2.466 0 1.61.82 3.027 2.068 3.868-.76-.025-1.475-.232-2.1-.586v.064c0 2.247 1.569 4.125 3.651 4.558-.38.104-.78.158-1.187.158-.29 0-.573-.028-.85-.081.588 1.84 2.293 3.179 4.318 3.216-1.556 1.218-3.518 1.944-5.644 1.944-.368 0-.73-.021-1.087-.064 2.009 1.289 4.404 2.04 6.963 2.04 8.35 0 12.92-6.918 12.92-12.92 0-.196-.004-.392-.012-.586.888-.64 1.658-1.442 2.278-2.355z"/></svg>
+                    </a>
+                </div>
+            </div>
